@@ -64,3 +64,7 @@ In keeping with formal verification standards, we clearly separate what is **mac
 1. **ECH Spectral Invariants & Weyl Law** ([CGHR15], [Iri15]): existence, spectrality, conformality, monotonicity, and volume asymptotics of three-dimensional ECH capacities on $(S^*_g M, \xi)$.
 2. **Global Sard–Smale Transversality** ([Sma65]): Fredholm Banach-manifold formulation of the parameterized closed-geodesic evaluation map and generic transversality on $C^m$ conformal slices (whose local Jacobi spanning, $\mathfrak{sl}(2, \mathbb{R})$ trace submersion, and Banach-to-Fréchet Baire density *are* machine-checked in `Section3_ConformalBumpiness.lean` and `Section3_FermiVariations.lean`).
 3. **Standard Global Surface-Manifold Charts**: existence of local isothermal and Fermi coordinates on closed smooth surfaces, strict geodesic convexity of small metric balls $B_R(x_0)$, and global Hamiltonian/Poincaré orbit correspondence for Maupertuis' principle.
+
+## License
+
+Copyright 2026 Artem Miroshnikov. Licensed under the [Apache License, Version 2.0](LICENSE).
