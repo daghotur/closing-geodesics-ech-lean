@@ -1,0 +1,11 @@
+/.lake/
+/build/
+*.olean
+*.ilean
+*.trace
+*.hash
+*.c
+*.o
+.DS_Store
+*~
+*.swp
